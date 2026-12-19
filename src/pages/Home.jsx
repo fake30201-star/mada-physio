@@ -45,7 +45,7 @@ function HeroArt() {
         </span>
         <div>
           <strong>أقرب موعد: النهارده 4:30 م</strong>
-          <span>متاح للحجز دلوقتي</span>
+          <span>مثال من بيانات العرض — مش موعد حقيقي</span>
         </div>
       </div>
 
@@ -54,8 +54,8 @@ function HeroArt() {
           <IconStar width="18" height="18" />
         </span>
         <div>
-          <strong>4.9/5</strong>
-          <span>186 تقييم</span>
+          <strong>4.9/5 <em className="demo-tag">مثال</em></strong>
+          <span>186 تقييم تجريبي</span>
         </div>
       </div>
     </div>
@@ -72,6 +72,7 @@ export default function Home() {
       <section className="hero">
         <div className="container hero-grid">
           <div>
+            <span className="demo-badge">نسخة عرض (Demo) — البيانات والأرقام هنا تجريبية</span>
             <span className="eyebrow">علاج طبيعي وتأهيل — {CLINIC.addressShort}</span>
             <h1>
               ترجع لحركتك، <em>خطوة بخطوة</em>
@@ -93,15 +94,15 @@ export default function Home() {
             </div>
             <div className="hero-stats">
               <div className="hero-stat">
-                <strong>+4,200</strong>
+                <strong>+4,200 <em className="demo-tag">مثال</em></strong>
                 <span>جلسة علاج</span>
               </div>
               <div className="hero-stat">
-                <strong>5</strong>
+                <strong>5 <em className="demo-tag">مثال</em></strong>
                 <span>أخصائيين متخصصين</span>
               </div>
               <div className="hero-stat">
-                <strong>4.9/5</strong>
+                <strong>4.9/5 <em className="demo-tag">مثال</em></strong>
                 <span>من تقييمات المرضى</span>
               </div>
               <div className="hero-stat">
@@ -109,6 +110,9 @@ export default function Home() {
                 <span>في الأسبوع</span>
               </div>
             </div>
+            <p className="hero-stats__note">
+              أرقام الجلسات والتقييمات وعدد الأخصائيين فوق تجريبية للعرض — مش إحصائيات حقيقية للمركز.
+            </p>
           </div>
           <HeroArt />
         </div>
@@ -266,10 +270,11 @@ export default function Home() {
 
       <section className="section">
         <div className="container">
-          <SectionHead eyebrow="آراء المرضى" title="ناس رجعت لحياتها" text="تجارب حقيقية من مرضى خلّصوا خطط علاجهم في المركز." />
+          <SectionHead eyebrow="آراء المرضى — نماذج" title="أمثلة على آراء المرضى" text="النصوص والأسماء دي مكتوبة كمثال للعرض — مش آراء مرضى حقيقيين ولا نتائج فعلية." />
           <div className="quotes">
             {TESTIMONIALS.map((q) => (
               <div className="quote" key={q.name}>
+                <span className="demo-chip">نموذج للعرض — رأي مكتوب كمثال</span>
                 <div className="stars">
                   {[0, 1, 2, 3, 4].map((i) => <IconStar key={i} />)}
                 </div>

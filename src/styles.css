@@ -60,6 +60,27 @@ input, select, textarea { font-family: inherit; font-size: 15px; }
   margin-bottom: 18px;
 }
 .eyebrow::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+/* ===== لافتات نسخة العرض (Demo) ===== */
+.demo-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #fdf3d8; color: #8a5a12; border: 1px solid #f0dcb0;
+  font-size: 12.5px; font-weight: 700; padding: 6px 13px; border-radius: 999px;
+  margin-bottom: 12px;
+}
+.demo-badge::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #d08a1e; }
+.demo-tag {
+  display: inline-block; margin-inline-start: 6px;
+  background: #fdf3d8; color: #8a5a12; border: 1px solid #f0dcb0;
+  font-size: 10.5px; font-weight: 700; padding: 1px 7px; border-radius: 999px;
+  font-style: normal; vertical-align: middle; white-space: nowrap;
+}
+.demo-chip {
+  display: inline-flex; align-items: center; gap: 6px; align-self: flex-start;
+  background: #fdf3d8; color: #8a5a12; border: 1px solid #f0dcb0;
+  font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+}
+.hero-stats__note { margin-top: 12px; font-size: 12.5px; color: var(--muted); max-width: 460px; }
 .section-head { max-width: 620px; margin-bottom: 40px; }
 .section-head h2 { font-size: clamp(26px, 3.4vw, 38px); margin-bottom: 12px; }
 .section-head p { color: var(--muted); font-size: 16.5px; }

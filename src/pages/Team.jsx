@@ -22,7 +22,7 @@ export default function Team() {
           <h1>الفريق الطبي</h1>
           <p>
             {(team || []).length ? `${(team || []).length} أخصائيين` : 'أخصائيين'}، كل واحد متخصص في مجال. اختار الأخصائي المناسب لحالتك، أو احجز تقييم أول
-            والأخصائي المتخصص هيتابع معاك من أول جلسة.
+            والأخصائي المتخصص هيتابع معاك من أول جلسة. الأسماء وسنوات الخبرة هنا متخيَّلة للعرض — مش فريق حقيقي.
           </p>
         </div>
       </section>
@@ -42,7 +42,7 @@ export default function Team() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: 5, marginTop: 6 }}>
                       <IconStar style={{ color: '#e0a13a' }} />
                       <span style={{ fontSize: 12.5, color: 'var(--muted)' }}>
-                        {t.years} سنة خبرة
+                        {t.years} سنة خبرة <em className="demo-tag">مثال</em>
                       </span>
                     </div>
                   </div>
