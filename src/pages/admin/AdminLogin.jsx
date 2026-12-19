@@ -91,8 +91,7 @@ export default function AdminLogin() {
 
           {mode === 'demo' && (
             <div className="login-hint">
-              وضع العرض التجريبي — البيانات محفوظة في المتصفح.<br />
-              الإيميل: <code>{DEMO_ADMIN.email}</code> · الباسورد: <code>{DEMO_ADMIN.password}</code>
+              وضع العرض التجريبي — البيانات محفوظة في المتصفح.
             </div>
           )}
 
