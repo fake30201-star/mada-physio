@@ -22,13 +22,6 @@ export default function Contact() {
           <div className="contact-card">
             <h3>بيانات المركز</h3>
             <div className="contact-lines">
-              <a className="contact-line" href={`tel:${CLINIC.phone}`}>
-                <span className="contact-line__icon"><IconPhone width="19" height="19" /></span>
-                <div>
-                  <small>تليفون</small>
-                  <strong className="num-ltr">{CLINIC.phoneDisplay}</strong>
-                </div>
-              </a>
               <a className="contact-line" href={whatsappLink(CLINIC.whatsapp, 'مساء الخير، عايز أستفسر عن موعد')}>
                 <span className="contact-line__icon"><IconWhatsapp width="19" height="19" /></span>
                 <div>

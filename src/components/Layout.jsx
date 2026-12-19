@@ -3,7 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useClinic } from '../lib/clinic.js'
 import { whatsappLink } from '../lib/helpers.js'
 import {
-  IconMenu, IconClose, IconPhone, IconWhatsapp, IconPin, IconClock, IconArrow, IconCalendar, IconShield,
+  IconMenu, IconClose, IconWhatsapp, IconPin, IconClock, IconArrow, IconCalendar, IconShield,
 } from './icons.jsx'
 
 export function Logo({ light = false }) {
@@ -69,10 +69,6 @@ export function SiteHeader() {
             ))}
           </nav>
           <div className="header-actions">
-            <a className="header-phone" href={`tel:${CLINIC.phone}`}>
-              <IconPhone width="18" height="18" />
-              <span className="num-ltr">{CLINIC.phoneDisplay}</span>
-            </a>
             <Link to="/booking" className="btn btn--primary btn--sm">
               احجز موعد
             </Link>
@@ -99,9 +95,6 @@ export function SiteHeader() {
           <Link to="/booking" className="btn btn--primary btn--lg">
             احجز موعدك
           </Link>
-          <a className="btn btn--ghost btn--lg" href={`tel:${CLINIC.phone}`}>
-            <IconPhone width="18" height="18" /> <span className="num-ltr">{CLINIC.phoneDisplay}</span>
-          </a>
         </div>
       )}
     </>
@@ -156,9 +149,6 @@ export function SiteFooter() {
           </div>
           <div className="footer-col">
             <h4>تواصل</h4>
-            <a href={`tel:${CLINIC.phone}`} style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <IconPhone width="16" height="16" /> <span className="num-ltr">{CLINIC.phoneDisplay}</span>
-            </a>
             <a
               href={whatsappLink(CLINIC.whatsapp)}
               style={{ display: 'flex', alignItems: 'center', gap: 8 }}

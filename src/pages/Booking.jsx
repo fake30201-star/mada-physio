@@ -10,7 +10,7 @@ import {
 } from '../lib/helpers.js'
 import { dayStatus, slotsForDoctor } from '../lib/availability.js'
 import {
-  IconCheck, IconCalendar, IconClock, IconWhatsapp, IconArrow, SERVICE_ICONS, IconSpark, IconPhone,
+  IconCheck, IconCalendar, IconClock, IconWhatsapp, IconArrow, SERVICE_ICONS, IconSpark,
 } from '../components/icons.jsx'
 
 const STEPS = ['الخدمة', 'الموعد', 'بياناتك']
@@ -435,9 +435,6 @@ export default function Booking() {
               الدفع في المركز كاش. لو محتاج تلغي أو تأجل، كلّمنا قبل الموعد بـ 6 ساعات على الأقل.
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginTop: 16 }}>
-              <a className="btn btn--ghost btn--sm" href={`tel:${CLINIC.phone}`}>
-                <IconPhone width="16" height="16" /> <span className="num-ltr">{CLINIC.phoneDisplay}</span>
-              </a>
               <a className="btn btn--wa btn--sm" href={whatsappLink(CLINIC.whatsapp, 'عايز أحجز موعد')}>
                 <IconWhatsapp width="16" height="16" /> واتساب
               </a>

@@ -6,7 +6,7 @@ import { useClinic } from '../lib/clinic.js'
 import { money, whatsappLink } from '../lib/helpers.js'
 import { SectionHead, LinkArrow } from '../components/Layout.jsx'
 import {
-  IconClock, IconCheck, IconPhone, IconWhatsapp, IconCalendar, IconPin, IconShield,
+  IconClock, IconCheck, IconWhatsapp, IconCalendar, IconPin, IconShield,
   IconStar, IconSpark, IconUsers, SERVICE_ICONS,
 } from '../components/icons.jsx'
 
@@ -301,9 +301,6 @@ export default function Home() {
             ))}
             <div style={{ marginTop: 18, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               <Link to="/booking" className="btn btn--primary btn--sm">احجز في ميعاد يناسبك</Link>
-              <a className="btn btn--ghost btn--sm" href={`tel:${CLINIC.phone}`}>
-                <IconPhone width="16" height="16" /> اتصل بينا
-              </a>
             </div>
           </div>
           <div className="visit-card">
@@ -338,9 +335,6 @@ export default function Home() {
             </div>
             <div className="cta-band__actions">
               <Link to="/booking" className="btn btn--light btn--lg">احجز موعد</Link>
-              <a className="btn btn--ghost btn--lg" style={{ color: '#fff', borderColor: 'rgba(255,255,255,.3)' }} href={`tel:${CLINIC.phone}`}>
-                <IconPhone width="18" height="18" /> <span className="num-ltr">{CLINIC.phoneDisplay}</span>
-              </a>
             </div>
           </div>
         </div>
